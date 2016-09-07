@@ -10,3 +10,4 @@ Welcome to the superlists wiki!
 I knew the concept of having development branch and then merging into master. The concept of staging site cleared it more as we can have a test site which is separate from the live site and we can play with the test cases and integration. Furthermore, chapter 9 tells more about automation for deployment using a tool called Fabric. This tutorial is the basis for understanding automation and some parts of continuous integration but there are better ways to achieve automation.
 - Chapter 10(Input Validation & organization test):
 Catching a validation error is a new concept learned in python.I have used the generic try-catch.
+Updating the view in the same page like manipulating the DOM in Javascript.
