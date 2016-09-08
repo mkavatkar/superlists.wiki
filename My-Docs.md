@@ -15,4 +15,3 @@ Updating the view in the same page like manipulating the DOM in Javascript.
 * Functional test - no errors
 * Unit tests - Two errors
 - Integrated Coverage with the project and I am excited to use it. Knowing which part of code is not tested with additional help of missing statements is really great.
-- 
