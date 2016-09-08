@@ -1,5 +1,6 @@
 Welcome to the superlists wiki!
 
+- Installation - Issues with firefox driver, hence used chrome driver.
 - The tutorial was developed using Django 1.8 and the latest version of Django 1.9 conflicts with some of the aspects of the code. 
 - Ex. csrf_token error. Solution: exempt the csrf token from the page.
 - Chapter 3-6 - **Django 1.9 errors(in terms of testcase failure)**
@@ -14,3 +15,4 @@ Updating the view in the same page like manipulating the DOM in Javascript.
 * Functional test - no errors
 * Unit tests - Two errors
 - Integrated Coverage with the project and I am excited to use it. Knowing which part of code is not tested with additional help of missing statements is really great.
+- 
