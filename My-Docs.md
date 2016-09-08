@@ -11,4 +11,6 @@ I knew the concept of having development branch and then merging into master. Th
 - Chapter 10(Input Validation & organization test):
 Catching a validation error is a new concept learned in python.I have used the generic try-catch.
 Updating the view in the same page like manipulating the DOM in Javascript.
+* Functional test - no errors
+* Unit tests - Two errors
 - Integrated Coverage with the project and I am excited to use it. Knowing which part of code is not tested with additional help of missing statements is really great.
